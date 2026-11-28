@@ -1,5 +1,5 @@
 # SCC Nexus Limited — UK Environmental Intelligence
-**Weekly review:** 2026-W47 | **Evidence as of:** 2026-11-22T14:02:03+00:00
+**Weekly review:** 2026-W48 | **Evidence as of:** 2026-11-28T13:16:20+00:00
 
 ## Executive summary
 - **554** distinct catalogue candidates, of which only **2** currently qualify for independent testing.
@@ -8,7 +8,7 @@
 - **Scientific decision: HOLD.** No claim of national completeness, scientific admissibility, exposure effects or historical data accuracy.
 - Evidence age: **0.0 days** — within 7-day reporting threshold.
 - **Upstream continuity:** One or more input receipts changed. This may reflect a fresh check, reclassification or revision, not necessarily new observations.
-- **Original catalogue handoff exported:** 2026-09-26T12:37:40+00:00 (57.1 days ago). This is an export receipt date, not an original-provider observation timestamp.
+- **Original catalogue handoff exported:** 2026-09-26T12:37:40+00:00 (63.0 days ago). This is an export receipt date, not an original-provider observation timestamp.
 
 ## Harvestability and coverage
 | Measure | Latest count | Change from prior distinct week |
@@ -19,9 +19,9 @@
 | Explicit air-context datasets | 284 | +0 |
 | Machine-readable candidates | 321 | +0 |
 | Endpoint probes | 117 | +0 |
-| Reachable endpoints | 92 | -1 |
-| Safety-policy blocks | 25 | -1 |
-| Candidates for independent tests | 2 | +1 |
+| Reachable endpoints | 94 | +2 |
+| Safety-policy blocks | 25 | +0 |
+| Candidates for independent tests | 2 | +0 |
 | Missing direct provider adapters | 15 | +0 |
 | Unreconciled monitoring networks | 17 | +0 |
 | Registered source systems | 16 | +0 |
@@ -44,7 +44,7 @@ SCC = Search, Corroborate, Communicate. VVIP = Validation, Verification, Integri
 The underlying focused discovery retained 16 successful searches from 16 queries. These are from the original recorded discovery run, not fresh weekly observations.
 A weekly report run reads previously committed files only. It does not prove any original-provider API or environmental station has been updated this week.
 Original discovery handoff exported: 2026-09-26T12:37:40+00:00 (distinct from the most recent endpoint qualification receipt).
-Previous comparable week: 2026-W46.
+Previous comparable week: 2026-W47.
 
 ### 2. Authoritative source connector gaps
 | Direct source adapter ID | Status |
@@ -129,12 +129,12 @@ Safety denials remain UNKNOWN reachability. They must never be automatically unb
 | Source type | SHA-256 |
 |---|---|
 | catalogue | 30612071f11531a5ae7cf5fd37e33c8eb31a3269f26adb7c5f3c93cb88b69fd4 |
-| coverage | f63ce3ca07b4bc6216c6e583f5197801a0aa64ce081064b7984907f96a570a4b |
+| coverage | 1e5cb5b0e9afe9c2172fec9360e47e7b3d01a15688d9c8fed3ec5523a2b56ad6 |
 | handoff | 104450db9c2f4d7f008bd6cc99940ec487144221faa00a26fce6f8e6cf76f472 |
-| harvest | cbbb68e997af7629e82495bc5df128ff1315dbb505247db3addb6b25f35e2c5a |
-| manifest | 6de7d2184f1f8d572adf086edfa9cc7c9308668e29882b924da8dbba1b066306 |
+| harvest | 22555191d8aff93d4625a17f2feee9f3269684e30ed7a8a53b45eb27a1c9ba36 |
+| manifest | c398258e6b42f8e638606c279abe4cd8782f5b7c48e011e80e36b5cc32a13f87 |
 | matrix | 53a4a652ec52962d159021c7d6f93f2068d5c350149ea37eb49083b978ac6c8a |
-| policy | 1e18f602c9737e49cc0281ff2c103ac561bbaaef222d493042fd51df7c9aa41d |
+| policy | cf4dacd878d1844251f0db497d40146cac5e8dff02ebbc2b2de71e8ea55e9db3 |
 
 ### 8. Reviewer evidence requests
 | Priority | Review gate | Current limitation | Required new evidence |
