@@ -19,7 +19,7 @@
   "national_completeness": "NOT_VERIFIED",
   "schema": "scc-environmental-intelligence-weekly-v1",
   "scientific_release": "HOLD",
-  "source_continuity": "CHANGED_REQUIRES_SOURCE_REVIEW",
+  "source_continuity": "UNCHANGED_FROM_PRIOR_WEEK",
   "source_digests": {
     "catalogue": "30612071f11531a5ae7cf5fd37e33c8eb31a3269f26adb7c5f3c93cb88b69fd4",
     "coverage": "1e5cb5b0e9afe9c2172fec9360e47e7b3d01a15688d9c8fed3ec5523a2b56ad6",
@@ -29,5 +29,5 @@
     "matrix": "53a4a652ec52962d159021c7d6f93f2068d5c350149ea37eb49083b978ac6c8a",
     "policy": "cf4dacd878d1844251f0db497d40146cac5e8dff02ebbc2b2de71e8ea55e9db3"
   },
-  "week": "2026-W48"
+  "week": "2026-W49"
 }
