@@ -5,7 +5,7 @@ relevant,Pollutant-relevant datasets,377,0,2026-12-12T19:51:29+00:00
 air_context,Explicit air-context datasets,284,0,2026-12-12T19:51:29+00:00
 machine,Machine-readable candidates,321,0,2026-12-12T19:51:29+00:00
 probed,Endpoint probes,117,0,2026-12-12T19:51:29+00:00
-reachable,Reachable endpoints,92,'-2,2026-12-12T19:51:29+00:00
+reachable,Reachable endpoints,92,0,2026-12-12T19:51:29+00:00
 policy,Safety-policy blocks,26,0,2026-12-12T19:51:29+00:00
 eligible,Candidates for independent tests,2,0,2026-12-12T19:51:29+00:00
 adapters_missing,Missing direct provider adapters,15,0,2026-12-12T19:51:29+00:00
