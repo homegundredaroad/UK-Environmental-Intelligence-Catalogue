@@ -11,6 +11,7 @@ on:
       - ".github/workflows/scc-airquality-handoff.yml"
       - "src/ukei/scc_handoff.py"
       - "tests/test_scc_handoff.py"
+      - "src/ukei/data/air_quality_authoritative_sources.v1.json"
 
 permissions:
   actions: read

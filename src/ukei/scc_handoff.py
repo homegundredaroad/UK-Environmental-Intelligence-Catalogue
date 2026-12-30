@@ -140,7 +140,9 @@ def build_handoff(
         national_networks = registry.get("national_networks")
         revision_rules = registry.get("historical_revision_rules")
         if not isinstance(source_systems, list) or not isinstance(national_networks, list):
-            raise ValueError("Authoritative air-quality registry is missing source_systems/national_networks")
+            raise ValueError(
+                "Authoritative air-quality registry is missing source_systems/national_networks"
+            )
         safe_registry, authoritative_registry_redactions = _sanitise(registry)
         reg_out = output / "authoritative-air-quality-registry.json.gz"
         reg_sha, reg_size = _write_gzip_json(reg_out, safe_registry)
@@ -149,10 +151,27 @@ def build_handoff(
             "reviewed_on": registry.get("reviewed_on"),
             "source_system_count": len(source_systems),
             "national_network_count": len(national_networks),
-            "historical_revision_rule_count": len(revision_rules) if isinstance(revision_rules, list) else 0,
-            "required_source_system_count": sum(bool(row.get("required_for_exhaustive")) for row in source_systems if isinstance(row, dict)),
-            "missing_direct_connector_count": sum(str(row.get("direct_connector_status") or "").upper() != "IMPLEMENTED" and bool(row.get("required_for_exhaustive")) for row in source_systems if isinstance(row, dict)),
-            "missing_network_enumeration_count": sum(str(row.get("enumeration_status") or "").upper() != "IMPLEMENTED" for row in national_networks if isinstance(row, dict)),
+            "historical_revision_rule_count": (
+                len(revision_rules) if isinstance(revision_rules, list) else 0
+            ),
+            "required_source_system_count": sum(
+                bool(row.get("required_for_exhaustive"))
+                for row in source_systems
+                if isinstance(row, dict)
+            ),
+            "missing_direct_connector_count": sum(
+                str(row.get("direct_connector_status") or "").upper()
+                not in {"IMPLEMENTED", "EXCEPTION_REVIEWED"}
+                and bool(row.get("required_for_exhaustive"))
+                for row in source_systems
+                if isinstance(row, dict)
+            ),
+            "missing_network_enumeration_count": sum(
+                str(row.get("enumeration_status") or "").upper()
+                not in {"IMPLEMENTED", "EXCEPTION_REVIEWED"}
+                for row in national_networks
+                if isinstance(row, dict)
+            ),
             "source_sha256": _sha256_bytes(authoritative_registry_path.read_bytes()),
             "handoff_sha256": reg_sha,
             "compressed_bytes": reg_size,
@@ -191,7 +210,9 @@ def build_handoff(
         "validation": validation_meta,
         "authoritative_registry": authoritative_registry_meta,
         "security": {
-            "sensitive_url_values_redacted": catalogue_redactions + validation_redactions + authoritative_registry_redactions,
+            "sensitive_url_values_redacted": (
+                catalogue_redactions + validation_redactions + authoritative_registry_redactions
+            ),
             "catalogue_redactions": catalogue_redactions,
             "validation_redactions": validation_redactions,
             "authoritative_registry_redactions": authoritative_registry_redactions,

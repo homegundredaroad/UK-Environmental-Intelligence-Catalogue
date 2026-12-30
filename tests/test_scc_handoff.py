@@ -95,7 +95,6 @@ def test_handoff_copies_validation_and_run_receipt(tmp_path: Path) -> None:
     assert "REDACTED" in validation_raw
 
 
-
 def test_handoff_includes_authoritative_registry(tmp_path: Path) -> None:
     catalogue = {"records": []}
     registry = {
@@ -104,9 +103,7 @@ def test_handoff_includes_authoritative_registry(tmp_path: Path) -> None:
         "source_systems": [
             {"id": "defra", "required_for_exhaustive": True, "direct_connector_status": "MISSING"}
         ],
-        "national_networks": [
-            {"id": "aurn", "enumeration_status": "MISSING"}
-        ],
+        "national_networks": [{"id": "aurn", "enumeration_status": "MISSING"}],
         "historical_revision_rules": [{"id": "ratified_can_change"}],
     }
     source = tmp_path / "catalogue.json"
@@ -129,6 +126,7 @@ def test_handoff_includes_authoritative_registry(tmp_path: Path) -> None:
         (tmp_path / "out" / "authoritative-air-quality-registry.json.gz").read_bytes()
     )
     assert json.loads(raw)["registry_version"] == 1
+
 
 def test_main_builds_receipt(tmp_path: Path, capsys: CaptureFixture[str]) -> None:
     source = tmp_path / "catalogue.json"
@@ -188,3 +186,26 @@ def test_handoff_rejects_incomplete_authoritative_registry(tmp_path: Path) -> No
             tmp_path / "out",
             authoritative_registry_path=registry_path,
         )
+
+
+def test_handoff_distinguishes_reviewed_exceptions_from_missing(tmp_path: Path) -> None:
+    source = tmp_path / "catalogue.json"
+    registry_path = tmp_path / "registry.json"
+    source.write_text(json.dumps({"records": []}), encoding="utf-8")
+    registry = {
+        "source_systems": [
+            {"required_for_exhaustive": True, "direct_connector_status": status}
+            for status in ("EXCEPTION_REVIEWED", "IMPLEMENTED", "MISSING")
+        ],
+        "national_networks": [
+            {"enumeration_status": status}
+            for status in ("EXCEPTION_REVIEWED", "IMPLEMENTED", "MISSING")
+        ],
+    }
+    registry_path.write_text(json.dumps(registry), encoding="utf-8")
+    receipt = build_handoff(source, tmp_path / "out", authoritative_registry_path=registry_path)
+    meta = receipt["authoritative_registry"]
+    assert meta["missing_direct_connector_count"] == 1
+    assert meta["missing_network_enumeration_count"] == 1
+    assert receipt["governance"]["scientific_admissibility_conferred"] is False
+    assert receipt["governance"]["production_change_authorised"] is False
