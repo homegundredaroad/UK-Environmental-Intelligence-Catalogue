@@ -96,7 +96,7 @@ def test_handoff_copies_validation_and_run_receipt(tmp_path: Path) -> None:
 
 
 def test_handoff_includes_authoritative_registry(tmp_path: Path) -> None:
-    catalogue = {"records": []}
+    catalogue: dict[str, list[object]] = {"records": []}
     registry = {
         "registry_version": 1,
         "reviewed_on": "2026-10-06",
