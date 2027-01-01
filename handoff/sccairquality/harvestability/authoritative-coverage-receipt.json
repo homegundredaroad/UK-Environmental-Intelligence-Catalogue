@@ -27,7 +27,7 @@
   "manifest_candidate_for_test_count": 2,
   "manifest_provider_count": 97,
   "manifest_record_count": 552,
-  "manifest_sha256": "8d0286739bd5ce16dda41062fa6326f7f62bd464fb75ee0467f1b92873640d97",
+  "manifest_sha256": "01f2dabf372ff8a3d052fb2d98f0fa1869f2840fef01ac71c645108855cd5bb1",
   "national_network_count": 17,
   "national_network_ids": [
     "acid-gas-aerosol",
@@ -69,7 +69,7 @@
     "tomps",
     "urban-no2"
   ],
-  "receipt_sha256": "e165837887fb13f94c8664bfb23d7d7069b64d79a101f21a31fef7724ebe96fe",
+  "receipt_sha256": "7d33bc7994abce98787a04460f4ce182bf4c778c2a1985d898ed34ddde373ead",
   "registry_reviewed_on": "2026-10-06",
   "registry_sha256": "4f1c5ac279bb86f1253ed551f29f48b34321b5b9f38a2bcdd12b35fc9442e60f",
   "registry_version": 1,
