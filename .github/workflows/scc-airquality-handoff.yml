@@ -14,7 +14,7 @@ on:
       - "src/ukei/data/air_quality_authoritative_sources.v1.json"
 
 permissions:
-  actions: read
+  actions: write
   contents: write
 
 concurrency:
@@ -26,7 +26,7 @@ jobs:
     name: Build and publish sanitised discovery handoff
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 35
     steps:
       - name: Check out catalogue
         uses: actions/checkout@v7
@@ -49,28 +49,39 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          latest_run() {
+            gh run list --repo "$GITHUB_REPOSITORY" --workflow focused-air-quality-intelligence.yml \
+              --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // ""'
+          }
+          find_artifact() {
+            artifact_id=""
+            artifact_digest=""
+            [ -n "$run_id" ] || return 0
+            artifact_json=$(gh api "/repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts")
+            artifact_id=$(printf '%s' "$artifact_json" | jq -r '[.artifacts[] | select(.name=="ukei-focused-air-quality-intelligence" and (.expired|not))][0].id // ""')
+            artifact_digest=$(printf '%s' "$artifact_json" | jq -r '[.artifacts[] | select(.name=="ukei-focused-air-quality-intelligence" and (.expired|not))][0].digest // ""')
+          }
           if [ "${{ github.event_name }}" = "workflow_run" ]; then
             run_id="${{ github.event.workflow_run.id }}"
           else
-            run_id=$(gh run list \
-              --repo "$GITHUB_REPOSITORY" \
-              --workflow focused-air-quality-intelligence.yml \
-              --status success \
-              --limit 1 \
-              --json databaseId \
-              --jq '.[0].databaseId')
+            run_id=$(latest_run)
           fi
-          if [ -z "$run_id" ] || [ "$run_id" = "null" ]; then
-            echo "No successful Focused AirQuality Intelligence run found." >&2
-            exit 1
+          find_artifact
+          # Artifacts expire after 30 days. Run discovery again once, instead of failing until someone notices.
+          if [ -z "$artifact_id" ] && [ "${{ github.event_name }}" != "workflow_run" ]; then
+            previous="$run_id"
+            echo "::warning::No stored discovery output; running Focused AirQuality Intelligence again."
+            gh workflow run focused-air-quality-intelligence.yml --repo "$GITHUB_REPOSITORY" --ref main
+            for _ in $(seq 1 60); do
+              sleep 30
+              run_id=$(latest_run)
+              if [ -n "$run_id" ] && [ "$run_id" != "$previous" ]; then break; fi
+            done
+            [ "$run_id" != "$previous" ] || run_id=""
+            find_artifact
           fi
-          artifact_json=$(gh api \
-            -H "Accept: application/vnd.github+json" \
-            "/repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts")
-          artifact_id=$(printf '%s' "$artifact_json" | jq -r '.artifacts[] | select(.name=="ukei-focused-air-quality-intelligence" and (.expired|not)) | .id' | head -n1)
-          artifact_digest=$(printf '%s' "$artifact_json" | jq -r '.artifacts[] | select(.name=="ukei-focused-air-quality-intelligence" and (.expired|not)) | .digest // ""' | head -n1)
-          if [ -z "$artifact_id" ] || [ "$artifact_id" = "null" ]; then
-            echo "Focused Air Quality artifact not found for run $run_id." >&2
+          if [ -z "$artifact_id" ]; then
+            echo "No stored output from a successful Focused AirQuality Intelligence run." >&2
             exit 1
           fi
           echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
