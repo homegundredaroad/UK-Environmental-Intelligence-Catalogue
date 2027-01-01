@@ -1,38 +1,38 @@
 # SCC Nexus Limited — UK Environmental Intelligence
-**Weekly review:** 2026-W52 | **Evidence as of:** 2026-12-26T11:07:21+00:00
+**Weekly review:** 2026-W53 | **Evidence as of:** 2027-01-01T11:47:28+00:00
 
 ## Executive summary
-- **554** distinct catalogue candidates, of which only **1** currently qualify for independent testing.
-- **25** source endpoints were blocked by network policy; they have not been established as missing or permanently inaccessible.
+- **552** distinct catalogue candidates, of which only **2** currently qualify for independent testing.
+- **23** source endpoints were blocked by network policy; they have not been established as missing or permanently inaccessible.
 - **15** official direct adapters and **17** monitoring-network enumerations remain missing.
 - **Scientific decision: HOLD.** No claim of national completeness, scientific admissibility, exposure effects or historical data accuracy.
 - Evidence age: **0.0 days** — within 7-day reporting threshold.
 - **Upstream continuity:** One or more input receipts changed. This may reflect a fresh check, reclassification or revision, not necessarily new observations.
-- **Original catalogue handoff exported:** 2026-09-26T12:37:40+00:00 (90.9 days ago). This is an export receipt date, not an original-provider observation timestamp.
+- **Original catalogue handoff exported:** 2027-01-01T11:45:39+00:00 (0.0 days ago). This is an export receipt date, not an original-provider observation timestamp.
 
 ## Harvestability and coverage
 | Measure | Latest count | Change from prior distinct week |
 |---|---:|---:|
-| Discovery records | 587 | +0 |
-| Distinct candidate datasets | 554 | +0 |
-| Pollutant-relevant datasets | 377 | +0 |
-| Explicit air-context datasets | 284 | +0 |
-| Machine-readable candidates | 321 | +0 |
-| Endpoint probes | 117 | +0 |
-| Reachable endpoints | 90 | -2 |
-| Safety-policy blocks | 25 | +0 |
-| Candidates for independent tests | 1 | -1 |
+| Discovery records | 584 | -3 |
+| Distinct candidate datasets | 552 | -2 |
+| Pollutant-relevant datasets | 374 | -3 |
+| Explicit air-context datasets | 282 | -2 |
+| Machine-readable candidates | 338 | +17 |
+| Endpoint probes | 120 | +3 |
+| Reachable endpoints | 98 | +8 |
+| Safety-policy blocks | 23 | -2 |
+| Candidates for independent tests | 2 | +1 |
 | Missing direct provider adapters | 15 | +0 |
 | Unreconciled monitoring networks | 17 | +0 |
 | Registered source systems | 16 | +0 |
-| Cross-media source signals | 403 | +0 |
+| Cross-media source signals | 399 | -4 |
 
 ## Priority recommendations
-- **P0 — Original discovery handoff age:** The upstream catalogue handoff is older than seven days. Evidence needed: New governed first-party discovery and original metadata version receipts.
 - **P0 — Official data connectors:** 15 required direct adapters absent. Evidence needed: Provider-native endpoint, bounded test and exact schema receipt.
 - **P0 — Monitoring network coverage:** 17 inventories lack reconciled stations. Evidence needed: Native active/closed station IDs and registry snapshots.
-- **P0 — Transport security:** 25 blocked URLs; not confirmed missing. Evidence needed: Source-verified redirect origins and secure allowlist review.
+- **P0 — Transport security:** 23 blocked URLs; not confirmed missing. Evidence needed: Source-verified redirect origins and secure allowlist review.
 - **P1 — Historical integrity:** Historical year-by-network completeness not demonstrated. Evidence needed: Original files, versions, checksums, stations and date grids.
+- **P1 — Scientific admissibility:** Independent measurement validation and corroboration incomplete. Evidence needed: Raw observations, units, QA flags, second-method reproduction.
 
 ## SCC and VVIP claim boundary
 SCC = Search, Corroborate, Communicate. VVIP = Validation, Verification, Integrity, Provenance. Discovery and software checks do not grant scientific publication permission. SCC Air Quality reacquires and validates evidence independently in its separate project.
@@ -43,8 +43,8 @@ SCC = Search, Corroborate, Communicate. VVIP = Validation, Verification, Integri
 ### 1. Acquisition provenance and evidence vintage
 The underlying focused discovery retained 16 successful searches from 16 queries. These are from the original recorded discovery run, not fresh weekly observations.
 A weekly report run reads previously committed files only. It does not prove any original-provider API or environmental station has been updated this week.
-Original discovery handoff exported: 2026-09-26T12:37:40+00:00 (distinct from the most recent endpoint qualification receipt).
-Previous comparable week: 2026-W51.
+Original discovery handoff exported: 2027-01-01T11:45:39+00:00 (distinct from the most recent endpoint qualification receipt).
+Previous comparable week: 2026-W52.
 
 ### 2. Authoritative source connector gaps
 | Direct source adapter ID | Status |
@@ -93,15 +93,15 @@ Previous comparable week: 2026-W51.
 | ukair-data-archive | United Kingdom | MISSING | 5 | 0 |
 | defra-get-air-pollution-data | United Kingdom | MISSING | 0 | 0 |
 | ukair-locally-managed | United Kingdom | MISSING | 2 | 0 |
-| laqm-central | England, Scotland and Wales with scheme-specific rules | MISSING | 6 | 0 |
-| scottish-air-quality-api | Scotland | MISSING | 29 | 1 |
+| laqm-central | England, Scotland and Wales with scheme-specific rules | MISSING | 5 | 0 |
+| scottish-air-quality-api | Scotland | MISSING | 29 | 2 |
 | wales-air-sos | Wales | MISSING | 0 | 0 |
 | wales-air-atom | Wales | MISSING | 0 | 0 |
 | ni-air-sos | Northern Ireland | MISSING | 4 | 0 |
 | ni-air-spatial-register | Northern Ireland | MISSING | 1 | 0 |
-| londonair-api | Greater London | MISSING | 38 | 1 |
+| londonair-api | Greater London | MISSING | 29 | 9 |
 | air-quality-england | England | MISSING | 0 | 0 |
-| breathe-london-api | Greater London | MISSING | 2 | 0 |
+| breathe-london-api | Greater London | MISSING | 2 | 2 |
 | actris-data-portal | European with UK facilities | MISSING | 0 | 0 |
 | ceda-moles | United Kingdom and international research holdings | MISSING | 7 | 0 |
 | openair-ukaq | United Kingdom | NOT_CANONICAL | 0 | 0 |
@@ -110,12 +110,12 @@ Previous comparable week: 2026-W51.
 Safety denials remain UNKNOWN reachability. They must never be automatically unblocked, counted as dataset losses or promoted to research-ready.
 | Publisher | Blocked |
 |---|---:|
-| City of York Council | 22 |
-| Leeds City Council | 3 |
+| City of York Council | 21 |
+| Greater London Authority | 2 |
 
 | Safety category | Count |
 |---|---:|
-| redirect_disallowed | 25 |
+| redirect_disallowed | 23 |
 
 ### 6. Historical and scientific interpretation safeguards
 - Reconcile official UK station and network IDs with source-native records.
@@ -128,21 +128,20 @@ Safety denials remain UNKNOWN reachability. They must never be automatically unb
 ### 7. Verified-input SHA-256 fingerprints
 | Source type | SHA-256 |
 |---|---|
-| catalogue | 30612071f11531a5ae7cf5fd37e33c8eb31a3269f26adb7c5f3c93cb88b69fd4 |
-| coverage | 39ad5b2d395b18dadb736d894736785b23977045e875d08291c7be3ebc12ec7d |
-| handoff | 104450db9c2f4d7f008bd6cc99940ec487144221faa00a26fce6f8e6cf76f472 |
-| harvest | f408de38a5a5d31b031c0bb4d3454f1c18dc328e68d4321e344924fb2edde951 |
-| manifest | 872af87ec026390d8e742b64290b62bad3024bc4d0f79fc7ea02b8f612cef18c |
-| matrix | 53a4a652ec52962d159021c7d6f93f2068d5c350149ea37eb49083b978ac6c8a |
-| policy | e932e760475c0d34e956f0ef9fd25cba20dde1d07216570ef3836625e4e296ff |
+| catalogue | ae9464104c4120c0dc96f4a7438cde34ac9a0e7016e6a02696254ccf43dce140 |
+| coverage | 962b713f377f5234a4fe683dee0996ca0100ebad0ae202a4f2fa42ded62b70b8 |
+| handoff | 5b9ce9cb966f3d116b5797c9d65d54695f9688b25923d7c4023fbef3d401318b |
+| harvest | 903c221a9d644746cbb846929f38a939818db2b5ec56c0ee21f4e17e11ced90e |
+| manifest | 8d0286739bd5ce16dda41062fa6326f7f62bd464fb75ee0467f1b92873640d97 |
+| matrix | abaf61eb0be84ec5a5b5084bf858fadf65890f296c72240cc4f798ca9511f688 |
+| policy | e7a9045c2a57f022e930cd9d4125d5a63a14238c633c635624e02ba431c9c510 |
 
 ### 8. Reviewer evidence requests
 | Priority | Review gate | Current limitation | Required new evidence |
 |---|---|---|---|
-| P0 | Original discovery handoff age | The upstream catalogue handoff is older than seven days | New governed first-party discovery and original metadata version receipts |
 | P0 | Official data connectors | 15 required direct adapters absent | Provider-native endpoint, bounded test and exact schema receipt |
 | P0 | Monitoring network coverage | 17 inventories lack reconciled stations | Native active/closed station IDs and registry snapshots |
-| P0 | Transport security | 25 blocked URLs; not confirmed missing | Source-verified redirect origins and secure allowlist review |
+| P0 | Transport security | 23 blocked URLs; not confirmed missing | Source-verified redirect origins and secure allowlist review |
 | P1 | Historical integrity | Historical year-by-network completeness not demonstrated | Original files, versions, checksums, stations and date grids |
 | P1 | Scientific admissibility | Independent measurement validation and corroboration incomplete | Raw observations, units, QA flags, second-method reproduction |
 | P1 | External peer scrutiny | Scientific publication approval not present | Named reviewer assessment, limitations and recorded sign-off |
