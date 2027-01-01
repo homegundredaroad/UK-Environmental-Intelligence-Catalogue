@@ -1,22 +1,22 @@
 {
-  "air_context_dataset_count": 284,
+  "air_context_dataset_count": 282,
   "blocked_or_redacted_auth_count": 6,
-  "candidate_for_test_count": 1,
-  "deduplicated_dataset_count": 554,
-  "duplicate_records_collapsed": 33,
-  "generated_at_utc": "2026-12-26T11:07:21+00:00",
+  "candidate_for_test_count": 2,
+  "deduplicated_dataset_count": 552,
+  "duplicate_records_collapsed": 32,
+  "generated_at_utc": "2027-01-01T11:47:28+00:00",
   "governance": {
     "claim_boundary": "Harvestability qualification is discovery evidence only. SCC Air Quality must independently reacquire and validate original-provider evidence before use.",
     "production_change_authorised": false,
     "review_status": "REVIEW_REQUIRED",
     "scientific_admissibility_conferred": false
   },
-  "input_record_count": 587,
-  "live_probes_performed": 117,
-  "machine_readable_count": 321,
-  "policy_blocked_count": 25,
+  "input_record_count": 584,
+  "live_probes_performed": 120,
+  "machine_readable_count": 338,
+  "policy_blocked_count": 23,
   "policy_review_queue": "policy-block-review.csv",
-  "reachable_count": 90,
-  "relevant_dataset_count": 377,
+  "reachable_count": 98,
+  "relevant_dataset_count": 374,
   "schema": "ukei_scc_air_quality_harvestability_v1"
 }
