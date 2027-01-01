@@ -1,0 +1,33 @@
+{
+  "discovery_handoff_as_of": "2027-01-01T11:54:14+00:00",
+  "evidence_as_of": "2027-01-01T11:56:22+00:00",
+  "metrics": {
+    "adapters_missing": 15,
+    "air_context": 282,
+    "cross_media_sources": 399,
+    "datasets": 552,
+    "eligible": 2,
+    "machine": 338,
+    "networks_missing": 17,
+    "policy": 24,
+    "probed": 120,
+    "reachable": 98,
+    "records": 584,
+    "relevant": 374,
+    "source_systems": 16
+  },
+  "national_completeness": "NOT_VERIFIED",
+  "schema": "scc-environmental-intelligence-weekly-v1",
+  "scientific_release": "HOLD",
+  "source_continuity": "CHANGED_REQUIRES_SOURCE_REVIEW",
+  "source_digests": {
+    "catalogue": "ae9464104c4120c0dc96f4a7438cde34ac9a0e7016e6a02696254ccf43dce140",
+    "coverage": "29354d710fd12bb8d2451807540f4190490d38696e8fb19a75444b5c1f4fe4bc",
+    "handoff": "a4fffb7dc79daa757e03eeeeeeb1c717f2ae0874ed62fd0da067e321161a7a47",
+    "harvest": "a92c271da7998801204a00edd4331c9bf553ab131080c6f98055dbb0c4948fba",
+    "manifest": "01f2dabf372ff8a3d052fb2d98f0fa1869f2840fef01ac71c645108855cd5bb1",
+    "matrix": "abaf61eb0be84ec5a5b5084bf858fadf65890f296c72240cc4f798ca9511f688",
+    "policy": "e8d2551f65aed32acc3dce27af3d24a86dfb958d405b51e2355ab1e64bb081ee"
+  },
+  "week": "2026-W53"
+}

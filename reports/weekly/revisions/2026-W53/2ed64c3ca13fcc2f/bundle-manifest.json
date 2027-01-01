@@ -1,0 +1,15 @@
+{
+  "file_sha256": {
+    "action-register.csv": "b2f69ae700220dca0537ce851c6128dc976d889a00bb2c59aee0846b951cc75f",
+    "dashboard.html": "997cd5c430900fac09905c6488032e79f4586c7a3e618a65f08216d893c6ad79",
+    "gap-register.csv": "4049d622e0c4a2e05a573c81d2514b41a32514c665718e0e85a41213c1c77151",
+    "metrics.csv": "d301b34d9b118c46e4b133daccaa723c6ebca27968180cf4d345454106b032df",
+    "public-summary.md": "cc58c152be5bb9237c343d346ac48e0aa950fc2f741f83f08ec0072ade2b164a",
+    "receipt.json": "19d3733027a02f04ae7bef3f14162069a3b8ed7a36642832b8ad635974acf92a",
+    "reviewer-report.md": "a44a6cd813a7349f86f757eb703f6a551e233cf30ae64dfe199b9837ec6e78c8",
+    "snapshot.json": "2ed64c3ca13fcc2fb041b7cd50df005d706ba8e995cfc2934c5ec4cb0c43d924"
+  },
+  "human_approval_present": false,
+  "schema": "scc-weekly-artifact-manifest/1",
+  "week": "2026-W53"
+}
