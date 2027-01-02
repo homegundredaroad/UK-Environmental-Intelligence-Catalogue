@@ -1,14 +1,14 @@
 # SCC Nexus Limited — UK Environmental Intelligence
-**Weekly review:** 2026-W53 | **Evidence as of:** 2027-01-01T11:56:22+00:00
+**Weekly review:** 2026-W53 | **Evidence as of:** 2027-01-02T11:38:02+00:00
 
 ## Executive summary
 - **552** distinct catalogue candidates, of which only **2** currently qualify for independent testing.
-- **24** source endpoints were blocked by network policy; they have not been established as missing or permanently inaccessible.
+- **23** source endpoints were blocked by network policy; they have not been established as missing or permanently inaccessible.
 - **15** official direct adapters and **17** monitoring-network enumerations remain missing.
 - **Scientific decision: HOLD.** No claim of national completeness, scientific admissibility, exposure effects or historical data accuracy.
 - Evidence age: **0.0 days** — within 7-day reporting threshold.
 - **Upstream continuity:** One or more input receipts changed. This may reflect a fresh check, reclassification or revision, not necessarily new observations.
-- **Original catalogue handoff exported:** 2027-01-01T11:54:14+00:00 (0.0 days ago). This is an export receipt date, not an original-provider observation timestamp.
+- **Original catalogue handoff exported:** 2027-01-01T11:54:14+00:00 (1.0 days ago). This is an export receipt date, not an original-provider observation timestamp.
 
 ## Harvestability and coverage
 | Measure | Latest count | Change from prior distinct week |
@@ -20,7 +20,7 @@
 | Machine-readable candidates | 338 | +17 |
 | Endpoint probes | 120 | +3 |
 | Reachable endpoints | 98 | +8 |
-| Safety-policy blocks | 24 | -1 |
+| Safety-policy blocks | 23 | -2 |
 | Candidates for independent tests | 2 | +1 |
 | Missing direct provider adapters | 15 | +0 |
 | Unreconciled monitoring networks | 17 | +0 |
@@ -30,7 +30,7 @@
 ## Priority recommendations
 - **P0 — Official data connectors:** 15 required direct adapters absent. Evidence needed: Provider-native endpoint, bounded test and exact schema receipt.
 - **P0 — Monitoring network coverage:** 17 inventories lack reconciled stations. Evidence needed: Native active/closed station IDs and registry snapshots.
-- **P0 — Transport security:** 24 blocked URLs; not confirmed missing. Evidence needed: Source-verified redirect origins and secure allowlist review.
+- **P0 — Transport security:** 23 blocked URLs; not confirmed missing. Evidence needed: Source-verified redirect origins and secure allowlist review.
 - **P1 — Historical integrity:** Historical year-by-network completeness not demonstrated. Evidence needed: Original files, versions, checksums, stations and date grids.
 - **P1 — Scientific admissibility:** Independent measurement validation and corroboration incomplete. Evidence needed: Raw observations, units, QA flags, second-method reproduction.
 
@@ -110,13 +110,12 @@ Previous comparable week: 2026-W52.
 Safety denials remain UNKNOWN reachability. They must never be automatically unblocked, counted as dataset losses or promoted to research-ready.
 | Publisher | Blocked |
 |---|---:|
-| City of Bradford Metropolitan District Council | 1 |
 | City of York Council | 21 |
 | Greater London Authority | 2 |
 
 | Safety category | Count |
 |---|---:|
-| redirect_disallowed | 24 |
+| redirect_disallowed | 23 |
 
 ### 6. Historical and scientific interpretation safeguards
 - Reconcile official UK station and network IDs with source-native records.
@@ -130,19 +129,19 @@ Safety denials remain UNKNOWN reachability. They must never be automatically unb
 | Source type | SHA-256 |
 |---|---|
 | catalogue | ae9464104c4120c0dc96f4a7438cde34ac9a0e7016e6a02696254ccf43dce140 |
-| coverage | 29354d710fd12bb8d2451807540f4190490d38696e8fb19a75444b5c1f4fe4bc |
+| coverage | ad0a43660a5fc4e8faf067cfca417a377d08a4fe2932d65c54bcd70cd230fb78 |
 | handoff | a4fffb7dc79daa757e03eeeeeeb1c717f2ae0874ed62fd0da067e321161a7a47 |
-| harvest | a92c271da7998801204a00edd4331c9bf553ab131080c6f98055dbb0c4948fba |
-| manifest | 01f2dabf372ff8a3d052fb2d98f0fa1869f2840fef01ac71c645108855cd5bb1 |
+| harvest | 4a5652bdebe6ce060bbe47feaff4acefa13ed2a0af7e9e53dc6a1aff92593e15 |
+| manifest | dc00fdd072f0512e31d2c527963455d9c6dd8666efef07c2f0fd0005b13c6d4f |
 | matrix | abaf61eb0be84ec5a5b5084bf858fadf65890f296c72240cc4f798ca9511f688 |
-| policy | e8d2551f65aed32acc3dce27af3d24a86dfb958d405b51e2355ab1e64bb081ee |
+| policy | 5c2249433b156ec6698c1f89e06c58ebf34502d389e812e9bad8d5ff94e93caf |
 
 ### 8. Reviewer evidence requests
 | Priority | Review gate | Current limitation | Required new evidence |
 |---|---|---|---|
 | P0 | Official data connectors | 15 required direct adapters absent | Provider-native endpoint, bounded test and exact schema receipt |
 | P0 | Monitoring network coverage | 17 inventories lack reconciled stations | Native active/closed station IDs and registry snapshots |
-| P0 | Transport security | 24 blocked URLs; not confirmed missing | Source-verified redirect origins and secure allowlist review |
+| P0 | Transport security | 23 blocked URLs; not confirmed missing | Source-verified redirect origins and secure allowlist review |
 | P1 | Historical integrity | Historical year-by-network completeness not demonstrated | Original files, versions, checksums, stations and date grids |
 | P1 | Scientific admissibility | Independent measurement validation and corroboration incomplete | Raw observations, units, QA flags, second-method reproduction |
 | P1 | External peer scrutiny | Scientific publication approval not present | Named reviewer assessment, limitations and recorded sign-off |

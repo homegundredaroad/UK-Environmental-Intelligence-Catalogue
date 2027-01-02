@@ -1,13 +1,13 @@
 {
   "file_sha256": {
-    "action-register.csv": "b2f69ae700220dca0537ce851c6128dc976d889a00bb2c59aee0846b951cc75f",
-    "dashboard.html": "997cd5c430900fac09905c6488032e79f4586c7a3e618a65f08216d893c6ad79",
+    "action-register.csv": "4a3421252451bcd6829e90908d5e08d1db5e5a50a5d968c7ab75fe05c759de7a",
+    "dashboard.html": "b7491a5f491af83c647023e277a01c0ae5cfa3ef00c0fa3adfdc1052d4552a01",
     "gap-register.csv": "4049d622e0c4a2e05a573c81d2514b41a32514c665718e0e85a41213c1c77151",
-    "metrics.csv": "d301b34d9b118c46e4b133daccaa723c6ebca27968180cf4d345454106b032df",
-    "public-summary.md": "cc58c152be5bb9237c343d346ac48e0aa950fc2f741f83f08ec0072ade2b164a",
-    "receipt.json": "19d3733027a02f04ae7bef3f14162069a3b8ed7a36642832b8ad635974acf92a",
-    "reviewer-report.md": "a44a6cd813a7349f86f757eb703f6a551e233cf30ae64dfe199b9837ec6e78c8",
-    "snapshot.json": "2ed64c3ca13fcc2fb041b7cd50df005d706ba8e995cfc2934c5ec4cb0c43d924"
+    "metrics.csv": "c3123e16b1410551f5c487f9d7050289b8b32b908b86d6a15bb2f90b78b96e51",
+    "public-summary.md": "77dbff4434a12ea3c1d3c135aa9abcb27f08e650a0d045365734e921658dd39f",
+    "receipt.json": "c8a32694f54418577a05f6e55feeff0fca744d80da2ba333721f14aaeeef78f2",
+    "reviewer-report.md": "a58df82e795a2fd62a6a764752a3568a5d432aaf89af82e96751862740a0ad99",
+    "snapshot.json": "b5d701cb86c5442e54d28b1760721fd25ce1f96ad139ce60f550c2acc777cb81"
   },
   "human_approval_present": false,
   "schema": "scc-weekly-artifact-manifest/1",

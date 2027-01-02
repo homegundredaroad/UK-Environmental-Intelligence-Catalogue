@@ -1,14 +1,14 @@
 metric_id,measure,value,previous_week_change,evidence_as_of
-records,Discovery records,584,'-3,2027-01-01T11:56:22+00:00
-datasets,Distinct candidate datasets,552,'-2,2027-01-01T11:56:22+00:00
-relevant,Pollutant-relevant datasets,374,'-3,2027-01-01T11:56:22+00:00
-air_context,Explicit air-context datasets,282,'-2,2027-01-01T11:56:22+00:00
-machine,Machine-readable candidates,338,17,2027-01-01T11:56:22+00:00
-probed,Endpoint probes,120,3,2027-01-01T11:56:22+00:00
-reachable,Reachable endpoints,98,8,2027-01-01T11:56:22+00:00
-policy,Safety-policy blocks,24,'-1,2027-01-01T11:56:22+00:00
-eligible,Candidates for independent tests,2,1,2027-01-01T11:56:22+00:00
-adapters_missing,Missing direct provider adapters,15,0,2027-01-01T11:56:22+00:00
-networks_missing,Unreconciled monitoring networks,17,0,2027-01-01T11:56:22+00:00
-source_systems,Registered source systems,16,0,2027-01-01T11:56:22+00:00
-cross_media_sources,Cross-media source signals,399,'-4,2027-01-01T11:56:22+00:00
+records,Discovery records,584,'-3,2027-01-02T11:38:02+00:00
+datasets,Distinct candidate datasets,552,'-2,2027-01-02T11:38:02+00:00
+relevant,Pollutant-relevant datasets,374,'-3,2027-01-02T11:38:02+00:00
+air_context,Explicit air-context datasets,282,'-2,2027-01-02T11:38:02+00:00
+machine,Machine-readable candidates,338,17,2027-01-02T11:38:02+00:00
+probed,Endpoint probes,120,3,2027-01-02T11:38:02+00:00
+reachable,Reachable endpoints,98,8,2027-01-02T11:38:02+00:00
+policy,Safety-policy blocks,23,'-2,2027-01-02T11:38:02+00:00
+eligible,Candidates for independent tests,2,1,2027-01-02T11:38:02+00:00
+adapters_missing,Missing direct provider adapters,15,0,2027-01-02T11:38:02+00:00
+networks_missing,Unreconciled monitoring networks,17,0,2027-01-02T11:38:02+00:00
+source_systems,Registered source systems,16,0,2027-01-02T11:38:02+00:00
+cross_media_sources,Cross-media source signals,399,'-4,2027-01-02T11:38:02+00:00
